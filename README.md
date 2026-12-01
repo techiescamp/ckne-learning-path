@@ -14,7 +14,7 @@ If you plan to use this repo as a reference, please hit the star so that others 
 
 <a id="exam-coupon"></a>
 
-## [50% OFF] CKNE, CKA, CKAD...Exams (Ending Soon!)
+## [50% OFF] CKNE, CKA, CKAD...Exams (Only 3 3 Days left)
 
 Save flat 50% on CKNE and other k8s certs with this coupon code.
 > [!IMPORTANT]
