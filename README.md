@@ -14,13 +14,13 @@ If you plan to use this repo as a reference, please hit the star so that others 
 
 <a id="exam-coupon"></a>
 
-## [50% OFF] CKNE, CKA, CKAD...Exams (Only 3 Days left)
+## [30% OFF] CKNE, CKA, CKAD...Exams
 
-Save flat 50% on CKNE and other k8s certs with this coupon code.
+Save flat 30% on CKNE and other k8s certs with this coupon code.
 > [!IMPORTANT]
-> **Coupon:** Use code **BFCM26CCCT** at [kube.promo/ckne](https://kube.promo/recommends/ckne/)
+> **Coupon:** Use code **DCUBE30** at [kube.promo/ckne](https://kube.promo/recommends/ckne/)
 
-Using code, **BFCM26BUNCT**, you can save up to 60% on the following k8s bundles:
+Using code, **DCUBE30**, you can save up to 35% on the following k8s bundles:
 
 - CKA + CKAD: [kube.promo/cka-ckad](https://kube.promo/cka-ckad)
 - CKA + CKS Bundle: [kube.promo/bundle](https://kube.promo/bundle)
