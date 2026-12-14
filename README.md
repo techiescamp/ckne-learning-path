@@ -14,13 +14,13 @@ If you plan to use this repo as a reference, please hit the star so that others 
 
 <a id="exam-coupon"></a>
 
-## [30% OFF] CKNE, CKA, CKAD...Exams
+## [40% OFF] CKNE, CKA, CKAD...Exams
 
-Save flat 30% on CKNE and other k8s certs with this coupon code.
+Save flat 40% on CKNE and other k8s certs with this coupon code.
 > [!IMPORTANT]
-> **Coupon:** Use code **DCUBE30** at [kube.promo/ckne](https://kube.promo/recommends/ckne/)
+> **Coupon:** Use code **GLIDE26CT** at [kube.promo/ckne](https://kube.promo/recommends/ckne/)
 
-Using code, **DCUBE30**, you can save up to 35% on the following k8s bundles:
+Using code, **GLIDE26CT**, you can save up to 40% on the following k8s bundles:
 
 - CKA + CKAD: [kube.promo/cka-ckad](https://kube.promo/cka-ckad)
 - CKA + CKS Bundle: [kube.promo/bundle](https://kube.promo/bundle)
